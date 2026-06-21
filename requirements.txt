@@ -1,2 +1,2 @@
 @echo off
-cd /d "C:\Users\Dell\Desktop\AI streamlit scikit-learn pandas numpy joblib nltk
+cd /d "C:\Users\Dell\Desktop\AI projrct streamlit scikit-learn pandas numpy joblib nltk
